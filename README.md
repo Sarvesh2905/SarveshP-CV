@@ -4,5 +4,3 @@ Hi, I'm Sarvesh 👋
 ⚛️ React Developer Intern @ CIRCOR  
 🚀 Passionate about building scalable applications  
 
-📌 Projects:
-- Placement Management System
